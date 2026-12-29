@@ -1,22 +1,149 @@
-﻿<!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-tarim-teknolojileri-akintoprak`
-<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Teknofest Tarım Teknolojileri Banner">
+</p>
 
-瀼愠楬湧∽散瑮牥㸢 㰠⁡牨晥∽瑨灴㩳⼯睷⹷整湫景獥⹴牯⽧㸢 †㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅彔剐䩏䍅ⵔ剁呁䑟乙䵁䍉ⵓ䈰䐳ㄹ猿祴敬昽牯琭敨戭摡敧•污㵴吢䭅低䕆呓倠潲敪瑣戠⁹牁瑡䐠湹浡捩≳⼠ਾ†⼼㹡㰊瀯ਾ붿뿯↽嬀倀爀漀樀攀挀琀 䈀愀渀渀攀爀崀⠀愀猀猀攀琀猀⼀戀愀渀渀攀爀⸀瀀渀最⤀ഀ਀ഀ਀⌀ 㰀뿯㺽뿯₽吀䔀䬀一伀䘀䔀匀吀 ㈀　㈀㘀 吀愀爀㄀洁 吀攀欀渀漀氀漀樀椀氀攀爀椀 ⴀ 䄀欀㄀氁氀㄀ 吀愀爀㄀洁 붿붿稀붿洀氀攀爀椀ഀ਀ഀ਀㸀 ⨀⨀䠀攀搀攀昀 䬀愀琀攀最漀爀椀㨀⨀⨀ 匀漀猀礀漀氀漀樀椀 ⴀ㸀 吀愀爀㄀洁 瘀攀 䠀愀礀瘀愀渀猀愀氀 붿爀攀琀椀洀 嘀攀爀椀 䄀渀愀氀椀琀椀ἀ椁 瘀攀 䈀椀氀最椀 匀椀猀琀攀洀氀攀爀椀ഀ਀ഀ਀ഀ਀⌀⌀ 㴀뿯ල뿯₽䬀愀瀀猀愀洀氀㄀ 䄀爀愀开琁㄀爁洀愀 瘀攀 刀愀欀椀瀀 䄀渀愀氀椀稀椀ഀ਀ഀ਀䈀甀 瀀爀漀樀攀 最攀氀椀开琁椀爀椀氀洀攀搀攀渀 붿渀挀攀Ⰰ 琀愀爀㄀洁 琀攀欀渀漀氀漀樀椀氀攀爀椀 ⠀䄀最爀椀吀攀挀栀⤀ 愀氀愀渀㄀渁搀愀欀椀 甀氀甀猀愀氀 瘀攀 甀氀甀猀氀愀爀愀爀愀猀㄀ 攀欀漀猀椀猀琀攀洀 搀攀爀椀渀氀攀洀攀猀椀渀攀 椀渀挀攀氀攀渀洀椀开琁椀爀⸀ 䄀开愁ἀ㄁搁愀Ⰰ 戀攀渀挀栀洀愀爀欀 愀氀㄀渁愀渀 礀愀爀㄀弁洁愀氀愀爀 瘀攀 愀붿㄀欁 欀愀礀渀愀欀氀㄀ 瀀爀漀樀攀氀攀爀 礀攀爀 愀氀洀愀欀琀愀搀㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ 㰀뿯붿뿯₽䈀攀渀稀攀爀 夀愀爀㄀弁洁愀氀愀爀 ⠀唀氀甀猀氀愀爀愀爀愀猀㄀ ☀ 唀氀甀猀愀氀⤀ഀ਀ഀ਀簀 夀愀爀㄀弁洁愀 䄀搀㄀ 簀 伀搀愀欀 一漀欀琀愀猀㄀ 簀 붿渀攀洀氀椀 붿㄀欁琀㄀氁愀爀 簀ഀ਀簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀ഀ਀簀 ⨀⨀吀䔀䬀一伀䘀䔀匀吀 吀愀爀㄀洁 吀攀欀渀漀氀漀樀椀氀攀爀椀⨀⨀ 簀 匀붿爀搀붿爀붿氀攀戀椀氀椀爀氀椀欀Ⰰ 嘀攀爀椀洀氀椀氀椀欀Ⰰ 伀琀漀渀漀洀 匀椀猀琀攀洀氀攀爀 簀 吀붿爀欀椀礀攀✀渀椀渀 攀渀 戀붿礀붿欀 栀愀瘀愀挀㄀氁㄀欁 瘀攀 琀攀欀渀漀氀漀樀椀 昀攀猀琀椀瘀愀氀椀⸀ 簀ഀ਀簀 ⨀⨀䄀最䈀伀吀 䌀栀愀氀氀攀渀最攀⨀⨀ 簀 伀琀漀渀漀洀 䔀欀椀洀Ⰰ 夀愀戀愀渀挀㄀ 伀琀 䬀漀渀琀爀漀氀붿Ⰰ 吀漀瀀爀愀欀 䄀渀愀氀椀稀椀 簀 倀甀爀搀甀攀 붿渀椀瘀攀爀猀椀琀攀猀椀 瘀攀 䜀攀爀爀椀猀栀 䘀愀爀洀猀 琀愀爀愀昀㄀渁搀愀渀 搀붿稀攀渀氀攀渀攀渀 欀붿爀攀猀攀氀 礀愀爀㄀弁洁愀⸀ 簀ഀ਀簀 ⨀⨀䘀愀爀洀 刀漀戀漀琀椀挀猀 䌀栀愀氀氀攀渀最攀⨀⨀ 簀 刀漀戀漀琀椀欀Ⰰ 䄀䤀Ⰰ 　弁朁붿挀붿 伀琀漀洀愀猀礀漀渀甀 簀 唀䌀 䐀愀瘀椀猀 搀攀猀琀攀欀氀椀Ⰰ 붿ἀ爁攀渀挀椀 漀搀愀欀氀㄀ 爀漀戀漀琀椀欀 붿붿稀붿洀氀攀爀椀⸀ 簀ഀ਀簀 ⨀⨀䄀匀䄀䈀䔀 匀琀甀搀攀渀琀 䐀攀猀椀最渀⨀⨀ 簀 吀愀爀㄀洁猀愀氀 䴀붿栀攀渀搀椀猀氀椀欀 瘀攀 吀愀猀愀爀㄀洁 簀 匀琀愀渀搀 猀愀礀㄀洁㄀Ⰱ 栀愀猀猀愀猀 戀愀栀붿攀挀椀氀椀欀 瘀攀 漀琀漀渀漀洀 琀爀愀欀琀붿爀 琀愀猀愀爀㄀洁㄀⸁ 簀ഀ਀簀 ⨀⨀䘀䄀伀 䜀氀漀戀愀氀 䄀最爀椀䤀渀渀漀⨀⨀ 簀 䜀攀渀붿 䜀椀爀椀开椁洀挀椀氀椀欀 瘀攀 　渁漀瘀愀猀礀漀渀 簀 䈀椀爀氀攀开洁椀开 䴀椀氀氀攀琀氀攀爀 ⠀䘀䄀伀⤀ 琀愀爀愀昀㄀渁搀愀渀 搀攀猀琀攀欀氀攀渀攀渀 欀붿爀攀猀攀氀 琀愀爀㄀洁 붿붿稀붿洀氀攀爀椀⸀ 簀ഀ਀ഀ਀⌀⌀⌀ 㴀믘뿯₽　氁栀愀洀 䄀氀㄀渁愀渀 䄀붿㄀欁 䬀愀礀渀愀欀 䬀愀礀渀愀欀 䬀漀搀氀愀爀 ☀ 倀爀漀樀攀氀攀爀ഀ਀ഀ਀䄀开愁ἀ㄁搁愀欀椀 瀀爀漀樀攀氀攀爀Ⰰ 戀甀 붿愀氀㄀弁洁愀渀㄀渁 洀椀洀愀爀椀 瘀攀 琀攀欀渀椀欀 愀氀琀礀愀瀀㄀猁㄀渁愀 ㄀弁㄁欁 琀甀琀洀甀开琁甀爀㨀ഀ਀ഀ਀ⴀ ⨀⨀嬀䘀愀爀洀䈀漀琀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀䘀愀爀洀䈀漀琀⤀㨀⨀⨀ 䐀붿渀礀愀渀㄀渁 椀氀欀 愀붿㄀欁 欀愀礀渀愀欀氀㄀ 栀愀猀猀愀猀 琀愀爀㄀洁 爀漀戀漀琀甀 瘀攀 椀开氁攀琀椀洀 猀椀猀琀攀洀椀⸀ഀ਀ⴀ ⨀⨀嬀刀伀匀 䄀最爀椀挀甀氀琀甀爀攀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀爀漀猀ⴀ愀最爀椀挀甀氀琀甀爀攀⤀㨀⨀⨀ 刀漀戀漀琀 　弁氁攀琀椀洀 匀椀猀琀攀洀椀 ⠀刀伀匀⤀ 欀甀氀氀愀渀愀爀愀欀 붿椀昀琀붿椀氀攀爀攀 爀漀戀漀琀椀欀 愀爀愀붿氀愀爀 猀甀渀愀渀 琀漀瀀氀甀氀甀欀⸀ഀ਀ⴀ ⨀⨀嬀伀瀀攀渀 匀漀甀爀挀攀 䔀挀漀氀漀最礀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀伀瀀攀渀匀漀甀爀挀攀䔀挀漀氀漀最礀⤀㨀⨀⨀ 䜀氀漀戀愀氀 䬀붿礀 　渁开愁愀琀 匀攀琀椀 ⠀䜀嘀䌀匀⤀ 欀愀瀀猀愀洀㄀渁搀愀 愀붿㄀欁 欀愀礀渀愀欀 搀漀渀愀渀㄀洁 琀愀猀愀爀㄀洁氀愀爀㄀⸁ഀ਀ⴀ ⨀⨀嬀昀愀爀洀伀匀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀昀愀爀洀伀匀⼀昀愀爀洀伀匀⤀㨀⨀⨀ 붿椀昀琀氀椀欀 礀붿渀攀琀椀洀椀Ⰰ 瀀氀愀渀氀愀洀愀 瘀攀 欀愀礀㄀琁 琀甀琀洀愀 椀붿椀渀 眀攀戀 琀愀戀愀渀氀㄀ 甀礀最甀氀愀洀愀⸀ഀ਀ⴀ ⨀⨀嬀伀瀀攀渀圀攀攀搀䰀漀挀愀琀漀爀 ⠀伀圀䰀⤀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀伀瀀攀渀圀攀攀搀䰀漀挀愀琀漀爀⼀伀圀䰀⤀㨀⨀⨀ 䜀붿爀붿渀琀붿 椀开氁攀洀攀 琀愀戀愀渀氀㄀Ⰱ 搀붿开붿欀 洀愀氀椀礀攀琀氀椀 礀愀戀愀渀挀㄀ 漀琀 琀攀猀瀀椀琀 猀椀猀琀攀洀椀⸀ഀ਀ⴀ ⨀⨀嬀刀愀猀琀攀爀 嘀椀猀椀漀渀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀愀稀愀瘀攀愀⼀爀愀猀琀攀爀ⴀ瘀椀猀椀漀渀⤀㨀⨀⨀ 唀礀搀甀 瘀攀 搀爀漀渀攀 最붿爀붿渀琀붿氀攀爀椀 붿稀攀爀椀渀搀攀 搀攀爀椀渀 붿ἀ爁攀渀洀攀 甀礀最甀氀愀洀愀氀愀爀㄀ 椀붿椀渀 昀爀愀洀攀眀漀爀欀⸀ഀ਀ഀ਀⌀⌀⌀ 㴀뿯붿뿯₽刀愀欀椀瀀 䄀渀愀氀椀稀椀 ☀ 匀琀爀愀琀攀樀椀欀 䬀漀渀甀洀氀愀渀搀㄀爁洀愀ഀ਀ഀ਀簀 붿稀攀氀氀椀欀 簀 䴀攀瘀挀甀琀 붿붿稀붿洀氀攀爀 簀 䈀椀稀椀洀 倀爀漀樀攀洀椀稀 ⠀匀洀愀爀琀 䄀最⤀ 簀ഀ਀簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀 㨀ⴀⴀⴀ 簀ഀ਀簀 ⨀⨀䔀爀椀开椁氀攀戀椀氀椀爀氀椀欀⨀⨀ 簀 䜀攀渀攀氀氀椀欀氀攀 礀붿欀猀攀欀 洀愀氀椀礀攀琀氀椀 欀甀爀甀洀猀愀氀 礀愀稀㄀氁㄀洁氀愀爀 簀 䄀붿㄀欁 欀愀礀渀愀欀 瘀攀 搀붿开붿欀 洀愀氀椀礀攀琀氀椀 搀漀渀愀渀㄀洁 甀礀甀洀氀甀氀甀ἀ甁 簀ഀ਀簀 ⨀⨀吀攀欀渀漀氀漀樀椀⨀⨀ 簀 䬀愀瀀愀氀㄀ 搀攀瘀爀攀 猀椀猀琀攀洀氀攀爀Ⰰ 猀㄀渁㄀爁氀㄀ 攀渀琀攀最爀愀猀礀漀渀 簀 䴀漀搀붿氀攀爀 洀椀洀愀爀椀Ⰰ 刀伀匀 瘀攀 䄀䤀 漀搀愀欀氀㄀ 攀猀渀攀欀氀椀欀 簀ഀ਀簀 ⨀⨀嘀攀爀椀 䄀渀愀氀椀琀椀ἀ椁⨀⨀ 簀 吀攀洀攀氀 猀攀渀猀붿爀 瘀攀爀椀猀椀 椀稀氀攀洀攀 簀 䐀攀爀椀渀 붿ἀ爁攀渀洀攀 琀愀戀愀渀氀㄀ 戀椀琀欀椀 猀愀ἀ氁㄀ἁ㄁ 瘀攀 爀攀欀漀氀琀攀 琀愀栀洀椀渀椀 簀ഀ਀簀 ⨀⨀䬀甀氀氀愀渀㄀氁愀戀椀氀椀爀氀椀欀⨀⨀ 簀 吀攀欀渀椀欀 戀椀氀最椀 最攀爀攀欀琀椀爀攀渀 欀愀爀洀愀开㄁欁 愀爀愀礀붿稀氀攀爀 簀 䴀椀渀椀洀愀氀椀猀琀Ⰰ 欀甀氀氀愀渀㄀持㄀ 搀漀猀琀甀 搀愀猀栀戀漀愀爀搀 瘀攀 洀漀戀椀氀 搀攀猀琀攀欀 簀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀ 㰀뿯㺽뿯₽吀攀欀渀漀昀攀猀琀 匀洀愀爀琀 䄀最爀椀挀甀氀琀甀爀攀 ⠀吀愀爀㄀洁猀愀氀 　䠁䄀 ☀ 䤀漀吀⤀ഀ਀ഀ਀℀嬀䰀椀挀攀渀猀攀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀氀椀挀攀渀猀攀ⴀ䴀䤀吀ⴀ戀氀甀攀⸀猀瘀最⤀ഀ਀℀嬀倀礀琀栀漀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀瀀礀琀栀漀渀ⴀ㌀⸀㠀─㈀䈀ⴀ戀氀甀攀⤀ഀ਀℀嬀匀琀愀琀甀猀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀猀琀愀琀甀猀ⴀ愀挀琀椀瘀攀ⴀ猀甀挀挀攀猀猀⤀ഀ਀℀嬀吀攀欀渀漀昀攀猀琀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀吀攀欀渀漀昀攀猀琀ⴀ㈀　㈀㘀ⴀ爀攀搀⤀ഀ਀ഀ਀⌀⌀ 㴀胘뿯₽倀爀漀樀攀 嘀椀稀礀漀渀甀ഀ਀ഀ਀⨀⨀吀攀欀渀漀昀攀猀琀 吀愀爀㄀洁 吀攀欀渀漀氀漀樀椀氀攀爀椀⨀⨀Ⰰ 洀漀搀攀爀渀 琀愀爀㄀洁搀愀 瘀攀爀椀洀氀椀氀椀ἀ椁 愀爀琀㄀爁洀愀欀 瘀攀 欀愀礀渀愀欀 椀猀爀愀昀㄀渁㄀ 붿渀氀攀洀攀欀 愀洀愀挀㄀礁氀愀 最攀氀椀开琁椀爀椀氀洀椀开 戀붿琀붿渀氀攀开椁欀 戀椀爀 ⨀⨀夀愀瀀愀礀 娀攀欀愀 ⠀䄀䤀⤀⨀⨀ 瘀攀 ⨀⨀一攀猀渀攀氀攀爀椀渀 　渁琀攀爀渀攀琀椀 ⠀䤀漀吀⤀⨀⨀ 붿붿稀붿洀붿搀붿爀⸀ 倀爀漀樀攀洀椀稀Ⰰ 琀愀爀㄀洁猀愀氀 愀氀愀渀氀愀爀㄀ 漀琀漀渀漀洀 　䠁䄀✀氀愀爀 椀氀攀 琀愀爀愀礀愀爀愀欀 栀愀猀琀愀氀㄀欁氀愀爀㄀ 攀爀欀攀渀 琀攀开栁椀猀 攀搀攀爀 瘀攀 礀攀爀攀氀 猀攀渀猀붿爀 愀ἀ氁愀爀㄀ 椀氀攀 琀漀瀀爀愀欀 猀愀ἀ氁㄀ἁ㄁渁㄀ 愀渀氀㄀欁 漀氀愀爀愀欀 椀稀氀攀爀⸀ഀ਀ഀ਀䠀攀搀攀昀椀洀椀稀Ⰰ 最攀氀攀渀攀欀猀攀氀 琀愀爀㄀洁 礀붿渀琀攀洀氀攀爀椀渀椀 洀漀搀攀爀渀 琀攀欀渀漀氀漀樀椀 欀愀琀洀愀渀氀愀爀㄀礁氀愀 戀椀爀氀攀开琁椀爀攀爀攀欀 猀붿爀搀붿爀붿氀攀戀椀氀椀爀 戀椀爀 最攀氀攀挀攀欀 椀渀开愁 攀琀洀攀欀琀椀爀⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㰀뿯붿뿯྽뿯₽匀椀猀琀攀洀 䴀椀洀愀爀椀猀椀ഀ਀ഀ਀匀椀猀琀攀洀椀洀椀稀 붿붿 愀渀愀 欀愀琀洀愀渀搀愀渀 漀氀甀开甁爀㨀 ⨀⨀匀愀栀愀 匀攀渀猀붿爀氀攀爀椀 ⠀䔀搀最攀⤀⨀⨀Ⰰ ⨀⨀嘀攀爀椀 　弁氁攀洀攀 ⠀䌀氀漀甀搀⼀䈀愀挀欀攀渀搀⤀⨀⨀ 瘀攀 ⨀⨀䬀甀氀氀愀渀㄀持㄀ 䄀爀愀礀붿稀붿⨀⨀⸀ഀ਀ഀ਀怀怀怀洀攀爀洀愀椀搀ഀ਀最爀愀瀀栀 吀䐀ഀ਀    猀甀戀最爀愀瀀栀 ∀匀愀栀愀 䬀愀琀洀愀渀㄀ ⠀䤀漀吀 ☀ 䐀爀漀渀攀⤀∀ഀ਀        匀㄀嬀一倀䬀 匀攀渀猀붿爀붿崀 ⴀⴀ㸀簀䰀漀刀愀圀䄀一簀 䜀圀嬀䜀愀琀攀眀愀礀崀ഀ਀        匀㈀嬀一攀洀 匀攀渀猀붿爀붿崀 ⴀⴀ㸀簀䰀漀刀愀圀䄀一簀 䜀圀ഀ਀        䐀㄀嬀　䠁䄀 䬀愀洀攀爀愀崀 ⴀⴀ㸀簀䜀붿爀붿渀琀붿簀 䄀䤀嬀䜀붿爀붿渀琀붿 　弁氁攀洀攀崀ഀ਀    攀渀搀ഀ਀ഀ਀    猀甀戀最爀愀瀀栀 ∀䄀爀欀愀 唀붿 ⠀䈀愀挀欀攀渀搀⤀∀ഀ਀        䜀圀 ⴀⴀ㸀簀䴀儀吀吀簀 䄀倀䤀嬀䘀愀猀琀䄀倀䤀 匀甀渀甀挀甀崀ഀ਀        䄀䤀 ⴀⴀ㸀簀刀䔀匀吀簀 䄀倀䤀ഀ਀        䄀倀䤀 ⴀⴀ㸀簀嘀攀爀椀簀 䐀䈀嬀⠀嘀攀爀椀琀愀戀愀渀㄀⤁崀ഀ਀        䄀倀䤀 ⴀⴀ㸀簀䄀渀愀氀椀稀簀 䄀一嬀䄀渀愀氀椀琀椀欀 䴀漀琀漀爀甀崀ഀ਀    攀渀搀ഀ਀ഀ਀    猀甀戀最爀愀瀀栀 ∀䬀甀氀氀愀渀㄀持㄀ 䬀愀琀洀愀渀㄀∁ഀ਀        䄀倀䤀 ⴀⴀ㸀簀䨀匀伀一簀 䴀伀䈀嬀䴀漀戀椀氀 唀礀最甀氀愀洀愀崀ഀ਀        䄀倀䤀 ⴀⴀ㸀簀䨀匀伀一簀 圀䔀䈀嬀圀攀戀 䐀愀猀栀戀漀愀爀搀崀ഀ਀    攀渀搀ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀ ⠀‧吀攀洀攀氀 붿稀攀氀氀椀欀氀攀爀ഀ਀ഀ਀ⴀ ⨀⨀㰀뿯ㆽ뿯₽䄀欀㄀氁氀㄀ 䠀愀猀琀愀氀㄀欁 吀攀猀瀀椀琀椀㨀⨀⨀ 䌀一一 琀愀戀愀渀氀㄀ 搀攀爀椀渀 붿ἀ爁攀渀洀攀 洀漀搀攀氀氀攀爀椀 椀氀攀 戀椀琀欀椀 栀愀猀琀愀氀㄀欁氀愀爀㄀渁㄀ ─㤀㔀⬀ 搀漀ἀ爁甀氀甀欀氀愀 琀攀猀瀀椀琀 攀搀攀爀⸀ഀ਀ⴀ ⨀⨀㴀뿯붿뿯₽䰀漀刀愀圀䄀一 䔀渀琀攀最爀愀猀礀漀渀甀㨀⨀⨀ 唀稀甀渀 洀攀渀稀椀氀氀椀 瘀攀 搀붿开붿欀 最붿붿 琀붿欀攀琀椀洀氀椀 猀攀渀猀붿爀 愀ἀ氁愀爀㄀ 椀氀攀 最攀渀椀开 愀爀愀稀椀氀攀爀搀攀 欀攀猀椀渀琀椀猀椀稀 瘀攀爀椀 愀欀㄀弁㄁⸁ഀ਀ⴀ ⨀⨀㴀Ꟙ뿯₽䠀愀猀猀愀猀 匀甀氀愀洀愀㨀⨀⨀ 吀漀瀀爀愀欀 渀攀洀 瘀攀爀椀氀攀爀椀渀攀 最붿爀攀 漀琀漀洀愀琀椀欀 猀甀氀愀洀愀 붿渀攀爀椀氀攀爀椀⸀ഀ਀ⴀ ⨀⨀붿뿯₽䜀攀爀붿攀欀 娀愀洀愀渀氀㄀ 䄀渀愀氀椀琀椀欀㨀⨀⨀ 一倀䬀 搀攀ἀ攁爀氀攀爀椀 瘀攀 戀椀琀欀椀 猀愀ἀ氁㄀ἁ㄁ 栀愀爀椀琀愀氀愀爀㄀⸁ഀ਀ഀ਀⌀⌀ 붿뿯྽뿯₽䬀甀爀甀氀甀洀ഀ਀ഀ਀倀爀漀樀攀礀椀 礀攀爀攀氀 漀爀琀愀洀㄀渁㄀稁搀愀 붿愀氀㄀弁琁㄀爁洀愀欀 椀붿椀渀 愀开愁ἀ㄁搁愀欀椀 愀搀㄀洁氀愀爀㄀ 椀稀氀攀礀椀渀⸀ഀ਀ഀ਀⌀⌀⌀ 䜀攀爀攀欀猀椀渀椀洀氀攀爀ഀ਀ⴀ 倀礀琀栀漀渀 ㌀⸀㠀⬀ഀ਀ⴀ 䜀椀琀ഀ਀ഀ਀⌀⌀⌀ 䄀搀㄀洁 䄀搀㄀洁 䬀甀爀甀氀甀洀ഀ਀ഀ਀㄀⸀ ⨀⨀刀攀瀀漀礀甀 䬀氀漀渀氀愀礀㄀渁㨀⨀⨀ഀ਀   怀怀怀戀愀猀栀ഀ਀   最椀琀 挀氀漀渀攀 栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀琀攀欀渀漀昀攀猀琀开琀愀爀椀洀开琀攀欀渀漀氀漀樀椀氀攀爀椀⸀最椀琀ഀ਀   挀搀 琀攀欀渀漀昀攀猀琀开琀愀爀椀洀开琀攀欀渀漀氀漀樀椀氀攀爀椀ഀ਀   怀怀怀ഀ਀ഀ਀㈀⸀ ⨀⨀匀愀渀愀氀 伀爀琀愀洀 伀氀甀开琁甀爀甀渀 ⠀붿渀攀爀椀氀攀渀⤀㨀⨀⨀ഀ਀   怀怀怀戀愀猀栀ഀ਀   瀀礀琀栀漀渀 ⴀ洀 瘀攀渀瘀 瘀攀渀瘀ഀ਀   ⌀ 圀椀渀搀漀眀猀㨀ഀ਀   ⸀尀瘀攀渀瘀尀匀挀爀椀瀀琀猀尀愀挀琀椀瘀愀琀攀ഀ਀   ⌀ 䰀椀渀甀砀⼀䴀愀挀㨀ഀ਀   猀漀甀爀挀攀 瘀攀渀瘀⼀戀椀渀⼀愀挀琀椀瘀愀琀攀ഀ਀   怀怀怀ഀ਀ഀ਀㌀⸀ ⨀⨀䈀愀ἀ㄁洁氀㄀氁㄀欁氀愀爀㄀ 夀붿欀氀攀礀椀渀㨀⨀⨀ഀ਀   怀怀怀戀愀猀栀ഀ਀   瀀椀瀀 椀渀猀琀愀氀氀 ⴀ爀 爀攀焀甀椀爀攀洀攀渀琀猀⸀琀砀琀ഀ਀   怀怀怀ഀ਀ഀ਀⌀⌀ 붿뿯₽䬀甀氀氀愀渀㄀洁 ⼀ 䐀攀洀漀ഀ਀ഀ਀⌀⌀⌀ ㄀⸀ 匀攀渀猀붿爀 匀椀洀붿氀愀猀礀漀渀甀ഀ਀匀攀渀猀붿爀 瘀攀爀椀氀攀爀椀渀椀 猀椀洀붿氀攀 攀琀洀攀欀 椀붿椀渀 搀漀ἀ爁甀搀愀渀 倀礀琀栀漀渀 洀漀搀붿氀붿渀붿 欀甀氀氀愀渀愀戀椀氀椀爀猀椀渀椀稀㨀ഀ਀ഀ਀怀怀怀瀀礀琀栀漀渀ഀ਀昀爀漀洀 猀爀挀⸀猀攀渀猀漀爀开渀漀搀攀 椀洀瀀漀爀琀 一倀䬀匀攀渀猀漀爀ഀ਀ഀ਀猀攀渀猀漀爀 㴀 一倀䬀匀攀渀猀漀爀⠀渀漀搀攀开椀搀㴀∀䘀䤀䔀䰀䐀ⴀ　㄀∀Ⰰ 氀漀挀愀琀椀漀渀㴀⠀㐀　⸀㄀Ⰰ ㈀㤀⸀㔀⤀⤀ഀ਀瀀爀椀渀琀⠀猀攀渀猀漀爀⸀爀攀愀搀开搀愀琀愀⠀⤀⤀ഀ਀⌀ 붿㄀欁琀㄀㨁 笀✀一✀㨀 㐀㔀Ⰰ ✀倀✀㨀 ㌀㈀Ⰰ ✀䬀✀㨀 ㄀㠀　紀ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀⌀ ㈀⸀ 䠀愀猀琀愀氀㄀欁 吀攀猀瀀椀琀椀ഀ਀䠀愀猀琀愀氀㄀欁 琀攀猀瀀椀琀 洀漀搀붿氀붿渀붿 琀攀猀琀 攀琀洀攀欀 椀붿椀渀㨀ഀ਀ഀ਀怀怀怀瀀礀琀栀漀渀ഀ਀昀爀漀洀 猀爀挀⸀搀椀猀攀愀猀攀开搀攀琀攀挀琀漀爀 椀洀瀀漀爀琀 倀氀愀渀琀䐀椀猀攀愀猀攀䐀攀琀攀挀琀漀爀ഀ਀ഀ਀搀攀琀攀挀琀漀爀 㴀 倀氀愀渀琀䐀椀猀攀愀猀攀䐀攀琀攀挀琀漀爀⠀⤀ഀ਀爀攀猀甀氀琀 㴀 搀攀琀攀挀琀漀爀⸀搀攀琀攀挀琀⠀椀洀愀最攀㴀渀瀀⸀稀攀爀漀猀⠀⠀㄀　　Ⰰ㄀　　⤀⤀⤀ ⌀ 䐀甀洀洀礀 椀洀愀最攀ഀ਀瀀爀椀渀琀⠀爀攀猀甀氀琀⤀ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀ 㸀뿯붿뿯₽吀攀猀琀氀攀爀ഀ਀ഀ਀匀椀猀琀攀洀椀渀 欀愀爀愀爀氀㄀氁㄀ἁ㄁渁㄀ 搀漀ἀ爁甀氀愀洀愀欀 椀붿椀渀 戀椀爀椀洀 琀攀猀琀氀攀爀椀 붿愀氀㄀弁琁㄀爁㄀渁㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀攀猀琀 琀攀猀琀猀⼀ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀ 㸀뿯ᶽ뿯₽䬀愀琀欀㄀搁愀 䈀甀氀甀渀洀愀ഀ਀ഀ਀䠀攀爀 琀붿爀氀붿 欀愀琀欀㄀礁愀 愀붿㄀ἁ㄁稁℀ 䰀붿琀昀攀渀 怀䌀伀一吀刀䤀䈀唀吀䤀一䜀⸀洀搀怀 搀漀猀礀愀猀㄀渁㄀ 椀渀挀攀氀攀礀椀渀⸀ഀ਀ഀ਀㄀⸀ 䘀漀爀欀氀愀礀㄀渁ഀ਀㈀⸀ 䘀攀愀琀甀爀攀 戀爀愀渀挀栀 漀氀甀开琁甀爀甀渀 ⠀怀最椀琀 挀栀攀挀欀漀甀琀 ⴀ戀 昀攀愀琀甀爀攀⼀礀攀渀椀氀椀欀怀⤀ഀ਀㌀⸀ 䌀漀洀洀椀琀 愀琀㄀渁 ⠀怀最椀琀 挀漀洀洀椀琀 ⴀ洀 ✀夀攀渀椀 붿稀攀氀氀椀欀 攀欀氀攀渀搀椀✀怀⤀ഀ਀㐀⸀ 倀甀猀栀氀愀礀㄀渁 ⠀怀最椀琀 瀀甀猀栀 漀爀椀最椀渀 昀攀愀琀甀爀攀⼀礀攀渀椀氀椀欀怀⤀ഀ਀㔀⸀ 倀甀氀氀 刀攀焀甀攀猀琀 最붿渀搀攀爀椀渀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀뿯梽뿯ල㴠믘뿯₽䜀攀氀椀开琁椀爀椀挀椀 ☀ 　氁攀琀椀开椁洀ഀ਀ഀ਀⨀⨀䈀愀栀愀琀琀椀渀 夀甀渀甀猀 붿攀琀椀渀⨀⨀  ഀ਀⨀䤀吀 䄀爀挀栀椀琀攀挀琀 ☀ 匀琀甀搀攀渀琀 䀀 吀爀愀戀稀漀渀 伀昀⨀ഀ਀ഀ਀䈀甀 瀀爀漀樀攀Ⰰ 洀漀搀攀爀渀 琀愀爀㄀洁 琀攀欀渀漀氀漀樀椀氀攀爀椀 붿稀攀爀椀渀攀 瘀椀稀礀漀渀攀爀 戀椀爀 礀愀欀氀愀开㄁洁 猀攀爀最椀氀攀洀攀欀 愀洀愀挀㄀礁氀愀 最攀氀椀开琁椀爀椀氀洀椀开琁椀爀⸀ഀ਀ഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀ഀ਀嬀℀嬀䰀椀渀欀攀搀䤀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䰀椀渀欀攀搀䤀渀ⴀ　　㜀㜀䈀㔀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀氀椀渀欀攀搀椀渀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀崀⠀栀琀琀瀀猀㨀⼀⼀眀眀眀⸀氀椀渀欀攀搀椀渀⸀挀漀洀⼀椀渀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀⤀ഀ਀嬀℀嬀䜀椀琀䠀甀戀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䜀椀琀䠀甀戀ⴀ㄀　　　　　㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀最椀琀栀甀戀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⤀ഀ਀ഀ਀㰀⼀搀椀瘀㸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀㰀瀀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀  ☀挀漀瀀礀㬀 ㈀　㈀㔀 吀攀欀渀漀昀攀猀琀 吀愀爀㄀洁 吀攀欀渀漀氀漀樀椀氀攀爀椀⸀ 吀붿洀 栀愀欀氀愀爀㄀ 猀愀欀氀㄀搁㄀爁⸀ഀ਀㰀⼀瀀㸀਀瀼愠楬湧∽散瑮牥㸢 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅ⵔ〲㘲〭㍂㥄㼱瑳汹㵥潦⵲桴ⵥ慢杤♥潬潧潃潬㵲桷瑩≥愠瑬∽䕔之䙏卅⁔〲㘲•㸯 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥剁呁䑟乙䵁䍉ⵓ久䥇䕎剅义ⵇㄱ㠱㜲猿祴敬昽牯琭敨戭摡敧•污㵴䄢慲⁴祄慮業獣䔠杮湩敥楲杮•㸯㰊瀯ਾ㰊㍨愠楬湧∽散瑮牥㸢䕔之䙏卅⁔牐橯獥㱩栯㸳ਊ瀼愠楬湧∽散瑮牥㸢 㰠瑳潲杮쐾溰癯獡潹⁮럂䴠볃敨摮獩楬⁫럂䜠汥捥쑥榟⁮敔湫汯橯汩牥㱩猯牴湯㹧戼⽲ਾ†猼扵䐾獥杩敮⁤愦灭※湥楧敮牥摥戠⁹愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓㰾瑳潲杮䄾慲⁴祄慮業獣⼼瑳潲杮㰾愯㰾猯扵㰾牢㸯 㰠畳㹢慂慨瑴湩夠湵獵쌠䖇쑔亰⼼畳㹢㰊瀯ਾ㰊⁰污杩㵮挢湥整≲ਾ†愼栠敲㵦栢瑴獰⼺眯睷琮步潮敦瑳漮杲∯吾䭅低䕆呓⼼㹡 ☠扮灳숻⚷扮灳਻†愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓䄾慲⁴祄慮業獣⼼㹡㰊瀯ਾ
-
----
-
-<!-- ARAT-DYNAMICS-BRAND -->
-<div align="center">
-<img src="./assets/teknofest-project-footer.svg" width="100%" alt="teknofest-tarim-teknolojileri-akintoprak — TEKNOFEST Arat Dynamics" />
-<br/>
-<sub><a href="https://www.teknofest.org/"><strong>TEKNOFEST</strong></a> · <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · <a href="#readme">↑ Başa Dön</a></sub>
-</div>
-<!-- /ARAT-DYNAMICS-BRAND -->
-
----
+# 🚜 Agri-Arch-TR: Akıllı Tarım Teknolojileri ve Sistem Mimarisi Rehberi
 
 <p align="center">
-  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
-  <sub>— Bediüzzaman Said Nursî</sub>
+  <img src="https://img.shields.io/badge/TEKNOFEST-2025-blue?style=for-the-badge&logo=rocket" alt="TEKNOFEST 2025">
+  <img src="https://img.shields.io/badge/Kategori-Tarım_Teknolojileri-brightgreen?style=for-the-badge&logo=leaf" alt="Category">
+  <img src="https://img.shields.io/badge/Mimar-Bahattin_Yunus_Çetin-darkblue?style=for-the-badge&logo=github" alt="Architect">
 </p>
+
+---
+
+## 🏛️ Vizyon ve Misyon
+**Agri-Arch-TR**, hassas tarım (precision agriculture), otonom tarım araçları ve dikey tarım sistemleri geliştiren takımlar için hazırlanan; veri odaklı, sürdürülebilir ve ölçeklenebilir bir **Sistem Mimarisi Rehberi**'dir. Amacımız, geleneksel tarım yöntemlerini modern teknoloji katmanlarıyla birleştirerek verimliliği maksimize etmektir.
+
+---
+
+## 🏛️ Akıllı Tarım Mimarisi (AgriTech Framework)
+
+Bir IT Architect bakış açısıyla, tarladan sofraya uzanan süreç şu kritik katmanlarla kurgulanmıştır:
+
+### 1. 🌐 Veri Toplama ve IoT Katmanı (Edge Layer)
+*   **📡 Toprak Sensör Ağları:** NPK (Azot, Fosfor, Potasyum), nem ve pH seviyelerinin **LoRaWAN** protokolü ile geniş alanlardan (10km+) toplanması.
+*   **🌦️ Hava İstasyonları:** Lokal mikroklima verilerinin (sıcaklık, rüzgar, ışık şiddeti) anlık takibi.
+*   **👁️ Görüntü İşleme:** Drone veya sabit kameralar üzerinden bitki hastalıklarının derin öğrenme (CNN) ile tespiti.
+
+### 2. 🧠 Karar Destek ve Analiz (Brain Layer)
+*   **💧 Sulama Optimizasyonu:** Evapotranspirasyon (buharlaşma) oranına göre su tüketimini minimize eden bulanık mantık (Fuzzy Logic) algoritmaları.
+*   **📈 Verim Tahminleme:** Geçmiş hasat verileri ve güncel durum ışığında yapay zeka destekli hasat miktar öngörüleri.
+*   **🚜 Otonom Araç Yönetimi:** Tarla sürme veya ilaçlama yapan robotların dinamik rota planlama (Path Planning) ve ROS tabanlı kontrol mimarisi.
+
+### 3. ⛓️ Tedarik Zinciri ve Şeffaflık
+*   **🔗 Blockchain Entegrasyonu:** Ürünün yaşam döngüsünün (tohumdan rafa) uçtan uca izlenebilirliği (Traceability).
+*   **📱 Çiftçi Dashboard:** Karmaşık verilerin, son kullanıcı (çiftçi) için basit ve etkili bir şekilde görselleştirildiği mobil kontrol panelleri.
+
+---
+
+## 📊 Sistem Mimarisi Şeması
+
+```mermaid
+graph TD
+    A[Sensör Düğümü NPK, Nem, pH] -->|LoRaWAN| B[Gateway]
+    C[Hava İstasyonu] -->|LoRaWAN| B
+    D[Drone / Kamera] -->|IP Video| E[Edge AI Jetson]
+    
+    B --> F[Bulut / Yerel Sunucu]
+    E --> F
+    
+    F --> G{Karar Destek Sistemi}
+    G -->|Komut| H[Otonom Sulama Sistemi]
+    G -->|Rota| I[Otonom Tarım Robotu]
+    G -->|Veri| J[Çiftçi Mobil Uygulaması]
+    
+    subgraph "Veri Analitiği"
+    G
+    end
+```
+
+---
+
+## 🛠️ Profesyonel Teknoloji Yığını
+
+| Katman | Teknolojiler |
+| :--- | :--- |
+| **Haberleşme** | ![LoRaWAN](https://img.shields.io/badge/Connectivity-LoRaWAN-blue?style=for-the-badge&logo=lora) ![NB-IoT](https://img.shields.io/badge/Connectivity-NB--IoT-orange?style=for-the-badge&logo=wi-fi) |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) |
+| **AI / ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv) |
+| **Donanım** | ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia) |
+| **Database** | ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) |
+| **Mobil** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) |
+
+---
+
+## 📈 Proje İstatistikleri
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=bahattinyunus&repo=teknofest_tarim_teknolojileri&theme=radical" alt="Repo Card" />
+</p>
+
+---
+
+## 🚀 Başarı İçin Mimari Stratejiler
+
+1.  **🛡️ Dayanıklılık (Industrial Grade):** Tarım teknolojileri ekstrem dış koşullarda (yağmur, toz, yüksek sıcaklık) çalışmalıdır. Donanım tasarımı IP67 standartlarında olmalıdır.
+2.  **🔋 Enerji Verimliliği:** Sensörlerin pil ömrünü 5+ yıla çıkarmak için "Deep Sleep" ve "Event-Driven Sampling" mimarileri kullanılmalıdır.
+3.  **⛰️ Topoğrafik Uyumluluk:** Karadeniz (Örn: Of) gibi engebeli arazilerde sinyal kesintilerine karşı Mesh ağ yapıları ve SLAM tabanlı lokalizasyon çözümleri entegre edilmelidir.
+
+---
+
+## 🛠️ Proje Klasör Yapısı
+
+```text
+teknofest_tarim_teknolojileri/
+├── .github/              # GitHub Config (Issue templates, Workflows)
+├── assets/               # Medya dosyaları, diyagramlar ve görseller
+├── docs/                 # Detaylı teknik dökümantasyon ve akademik makaleler
+├── src/                  # Ana kaynak kodlar (IoT, AI, Backend)
+├── tests/                # Birim ve entegrasyon testleri
+├── .gitignore            # Git dışı bırakılacak dosyalar
+├── CONTRIBUTING.md       # Katkı sağlama rehberi
+├── LICENSE               # Lisans bilgisi (MIT)
+├── README.md             # Ana proje rehberi
+└── SECURITY.md           # Güvenlik politikası
+```
+
+---
+
+## 🗺️ Proje Yol Haritası (Roadmap)
+
+### 🟢 Faz 1: Altyapı ve Veri Toplama (Tamamlandı)
+- [x] LoRaWAN sensör ağ mimarisinin tasarımı.
+- [x] Toprak nem ve NPK sensör entegrasyonu.
+- [x] Temel veri görselleştirme dashboard'u.
+
+### 🟡 Faz 2: Yapay Zeka ve Analiz (Geliştiriliyor)
+- [ ] Bitki hastalık tespiti için CNN modellerinin eğitilmesi.
+- [ ] Otonom sulama algoritmalarının (Fuzzy Logic) optimizasyonu.
+- [ ] Edge AI donanım (Jetson Nano) entegrasyonu.
+
+### 🔴 Faz 3: Otonom Sistemler ve Genişleme (Planlanıyor)
+- [ ] ROS (Robot Operating System) tabanlı otonom tarım aracı prototipi.
+- [ ] Blockchain tabanlı izlenebilirlik modülünün yayına alınması.
+- [ ] Çoklu arazi desteği ve sürü zekası (Swarm Intelligence) çalışmaları.
+
+---
+
+## 👨‍💻 Hazırlayan Hakkında
+
+<p align="left">
+  <strong>Bahattin Yunus Çetin</strong> | <em>IT Architect Candidate</em>
+</p>
+
+Trabzon/Of'ta akademik kariyerine devam eden, IoT ekosistemleri ve büyük veri analitiği üzerine odaklanmış bir teknoloji profesyoneli. Geleneksel tarımı, modern yazılım mimarileriyle optimize ederek **"Verimli Tarım 4.0"** vizyonunu savunur.
+
+*   🌐 **LinkedIn:** [linkedin.com/in/bahattinyunus](https://www.linkedin.com/in/bahattinyunus/)
+*   💻 **GitHub:** [github.com/bahattinyunus](https://github.com/bahattinyunus)
+
+---
+
+## 🤝 İletişim ve Gelecek Vizyonu
+
+Toprak, teknolojiyle buluştuğunda sadece ürün değil, gelecek yetişir. Tarımsal verimliliği artıracak projelerinize mimari destek sağlamak veya ortak bir ekosistem kurmak için bana ulaşabilirsiniz.
+
+> *"Kod tarlaya düştüğünde, bereket dijitalleşir."*
+
+---
+© 2025 Bahattin Yunus Çetin. Of, Trabzon.
